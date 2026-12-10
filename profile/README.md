@@ -101,11 +101,11 @@ Aqui, você encontrará conteúdos como slides de aula, bibliografia, planos de 
 
 | **Disciplinas**                                  |
 |-------------------------------------------------|
-| [Engenharia Econômica]()|
-| [Língua Inglesa VII]()              |
-| [AGES IV]()                  |
-| [Segurança de Sistemas]()                       |
-| [Simulação e Métodos Analíticos]()           |
+| [Engenharia Econômica](https://github.com/Augusto-Baldino-Pucrs/Engenharia_Economica)|
+| [Língua Inglesa VII](https://github.com/Augusto-Baldino-Pucrs/Lingua_Inglesa_VII)              |
+| [AGES IV](https://github.com/Augusto-Baldino-Pucrs/AGES_IV)                  |
+| [Segurança de Sistemas](https://github.com/Augusto-Baldino-Pucrs/Seguranca_de_Sistemas)                       |
+| [Simulação e Métodos Analíticos](https://github.com/Augusto-Baldino-Pucrs/Simulacao_e_metodos_Analiticos)           |
 
 
 
