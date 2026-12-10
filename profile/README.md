@@ -1,7 +1,7 @@
 # Organização Acadêmica
 
 Esta organização reúne materiais e projetos desenvolvidos ao longo da minha trajetória acadêmica no curso de Bacharelado em Engenharia de Software pela PUCRS.
-Aqui, você encontrará conteúdos como slides de aula, bibliografia, planos de ensino, trabalhos acadêmicos, provas e outros recursos relevantes
+Aqui, você encontrará conteúdos como slides de aula, bibliografia, planos de ensino, trabalhos acadêmicos e outros recursos relevantes
 
 ### 1° Semestre  
 
@@ -96,6 +96,16 @@ Aqui, você encontrará conteúdos como slides de aula, bibliografia, planos de 
 | [Engenharia de Software Experimental](https://github.com/Augusto-Baldino-Pucrs/Engenharia_de_Software_Experimental)                  |
 | [Linguagens de Programação](https://github.com/Augusto-Baldino-Pucrs/Linguagens_de_Programacao)                       |
 | [Engenharia e Gestão do Conhecimento](https://github.com/Augusto-Baldino-Pucrs/Engenharia_e_Gestao_do_Conhecimento)           |
+
+### 10° Semestre  
+
+| **Disciplinas**                                  |
+|-------------------------------------------------|
+| [Engenharia Econômica]()|
+| [Língua Inglesa VII]()              |
+| [AGES IV]()                  |
+| [Segurança de Sistemas]()                       |
+| [Simulação e Métodos Analíticos]()           |
 
 
 
